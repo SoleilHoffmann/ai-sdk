@@ -252,46 +252,46 @@ importers:
     devDependencies:
       '@langchain/core':
         specifier: 1.5.1
-        version: 1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+        version: 1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       '@langchain/langgraph':
         specifier: 1.7.6
-        version: 1.7.6(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+        version: 1.7.6(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
       '@sap-ai-sdk/ai-api':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/context-registry':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/core':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/document-grounding':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/foundation-models':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/langchain':
         specifier: canary
-        version: 2.18.1-20261204121849.0(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(debug@4.4.3(supports-color@8.1.1))(langchain@1.6.9(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(debug@4.4.3(supports-color@8.1.1))(langchain@1.6.9(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1))(supports-color@8.1.1)
       '@sap-ai-sdk/llm-batch':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/openai':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(supports-color@8.1.1)(ws@8.23.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(supports-color@8.1.1)(ws@8.23.1)
       '@sap-ai-sdk/orchestration':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/prompt-registry':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/rpt':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-ai-sdk/tabpfn':
         specifier: canary
-        version: 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+        version: 2.18.1-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/connectivity':
         specifier: 4.10.0
         version: 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -312,10 +312,10 @@ importers:
         version: 2.1.0
       langchain:
         specifier: 1.6.9
-        version: 1.6.9(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1)
+        version: 1.6.9(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1)
       openai:
-        specifier: 7.68.0
-        version: 7.68.0(ws@8.23.1)(zod@4.6.7)
+        specifier: 7.69.0
+        version: 7.69.0(ws@8.23.1)(zod@4.6.7)
       oxlint:
         specifier: 1.96.0
         version: 1.96.0
@@ -1979,29 +1979,29 @@ packages:
   '@polka/url@1.0.0-next.29':
     resolution: {integrity: sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww==}
 
-  '@sap-ai-sdk/ai-api@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-0mXgl+JJQoF0IlrL/H7mB2Rej/HHKOowc1F4r+GiVNBo4011ZS0cTBxZ/9lQ+L9vwzL9It3lsSc5kOXwlgtu2A==}
-
   '@sap-ai-sdk/ai-api@2.19.1':
     resolution: {integrity: sha512-cswh/KKzuAT4o5bZd7n68Ei6dRp6IVEc2XTbgmuJng6jq3rtJlzfxeTVfZCOyCLhI6D25KTGTPp0z6YeMrTElw==}
 
-  '@sap-ai-sdk/context-registry@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-Fv/O5THjYfj1YGh4HtdEe5DETCQwPNkkmgJEJfscchkjRrQZ70LOV2ushQeL+jfaY+3yRQqMwwxW+DwIfirYSQ==}
+  '@sap-ai-sdk/ai-api@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-zXr9tmwQp/JrVWv5ykSOBuLn0j5OBkUSn/DxZ2chhFa5/d6pdIf9NDfdDyzvyovR3tIpwpUhCeXjeV8pXm40iw==}
 
-  '@sap-ai-sdk/core@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-xOlVOavu3JA0mN4FXX3V2MmUJB7vglbzt0EnlnA5V7GSx6NsGh2b48cDwt/csHCsw3ylq7KfGTNjlClm6ZDHbw==}
+  '@sap-ai-sdk/context-registry@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-IIyjd/1yc1ZPhhvMuIj9j00myLIrBPse/2GMjhgIns9JF1c4Q2wY9Uz9TQIgVeQfxEwnkC36Yw8QXq8z6QsHCA==}
 
   '@sap-ai-sdk/core@2.19.1':
     resolution: {integrity: sha512-A62LqLPRGCNC9eW0LktFQ9pHMahQj2CGvKIqTPSM93W0+JfIpcQlG5W+mGOGkAsnh1bD6Xi2uhEYnL6blNhZJA==}
 
-  '@sap-ai-sdk/document-grounding@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-7FKGtp++es1b9uDc2iyX673EdM6hFLFvqRtIuBktf89R2/2wzW7qTKAdg0uuYq2f1A5f+ldJK7pSt746GiF6Lw==}
+  '@sap-ai-sdk/core@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-T3b61G0TUs8bZf8xQuqcJFtIR96Fj7lN6+hCr7YM0uUeAF2xDvMtUvQaarRfbTckwejXe1X68B0NNJYB9NqCfg==}
 
-  '@sap-ai-sdk/foundation-models@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-dcOJbrzdYPgiaFXac4mYZ4aQptAtXaOSzrOVO+E/x8BppkuCyenGqBxXd3DBH5a0DFn24/JMo6Hj/irOlRIlwg==}
+  '@sap-ai-sdk/document-grounding@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-G/WCoxMXjnD5pbhHTRaNVtkOgzJBCb78K6Yh3gCmYnyXdtDdvOS0tHe10ocuqWWpbKiufB+X5CUZqHQLDuS/vw==}
 
-  '@sap-ai-sdk/langchain@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-LF8Gi0HpE8+gq7GfZKQsqS8igqDGdaFr+IwLkP5Ywd+1suEBJVfD5O9RGtUnJ/baV5zZ2pBxjLNZuc7baCfcAg==}
+  '@sap-ai-sdk/foundation-models@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-LTxXXfAT7duBJXzZ7uc0YqWgUYR7ytUKADOnJGJAlTdVzwwE9phflDo4d0SJC350ZQrwc3vxjTDz88E/ZCLNSA==}
+
+  '@sap-ai-sdk/langchain@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-XVUbAENXaKQ8JMTnfy7jb83dOiTUpU6mVw/KCZldFi0U6lRGAwsBToqYfU1Me3waJ0ziDUBTRVF+QLEUumhdfg==}
     peerDependencies:
       '@langchain/core': ^1.2.13
       langchain: ^1.5.14
@@ -2009,11 +2009,11 @@ packages:
       langchain:
         optional: true
 
-  '@sap-ai-sdk/llm-batch@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-+Z/2WnYj1df7b5n5YOtLv6XjHIhuQSsJNMUpqYTMQ5J2rvKeRhGkWWr5ALaiwKM+PLRJRLmbU4oOPunJZM4SRQ==}
+  '@sap-ai-sdk/llm-batch@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-JyHoFL+XNBvEICwy77qlHFkgH/PCyx98KHFGp5QEzKuclkxHyG0Shj2jTCdDmCxUuOKj+YcThRqFvngAvPwiRA==}
 
-  '@sap-ai-sdk/openai@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-jgpqI4vZl0ZiYCpCP7yOzAlsFDdzEfE2YaSDcfY/u9iAx7n2/7xtOawnxuBApkmYUxPvAc+CC1dndnvOrANebg==}
+  '@sap-ai-sdk/openai@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-Ynh1rHTi998TvNbHQHZJRahMZ3fDVaa/NVzN7jJX0LbK5VdC6hE/rwQBPXhXS70gumNSvLFUI0ATJ6Eym1JDfA==}
     peerDependencies:
       openai: ^7.5.0
       ws: ^8.20.0
@@ -2021,17 +2021,17 @@ packages:
       ws:
         optional: true
 
-  '@sap-ai-sdk/orchestration@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-mv5EJbgSi3xZ8NsOwA6mnjXukIJvRQIf0GkPc3C7+64VBfwAhIW17OuShWTxDrcjM0GrPuvNkBUnoFuH/+3XpA==}
+  '@sap-ai-sdk/orchestration@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-ilwwvkbi3UWRi5F2ZWPbJzQiVZLj2sBjLAI8KQUc8ZJxtfK/DFNBGbSkCZz0wCs9vhcpqD4AjE10k6ID0ftYSA==}
 
-  '@sap-ai-sdk/prompt-registry@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-wCAdy7Kk+KoqnTZ2zO2Dj1StORNULwF0c5uzfIKYiopP+gYdjrt6rbmAAk0WTDDjZg0mtJFjgj/LjHk+Gj8GJg==}
+  '@sap-ai-sdk/prompt-registry@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-bdDOipsZOF1AwiFgQZF/oi2oApPIIj3KjhbVN6QWjAHdlzKT2WQXYqgHfJmyEo2T4n3fJl6ncB22yrXhE241sA==}
 
-  '@sap-ai-sdk/rpt@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-dE/vfN3rPXy7MH9A3q5mlQOie4/50uRPWAWxvRM1+DXU+gKx3V0CpH6KRuslG5Wg7snU4TpVQxjQV8wWpvTgMA==}
+  '@sap-ai-sdk/rpt@2.19.2-20261207011147.0':
+    resolution: {integrity: sha512-oySR1ohMjfC8sCmZVg5tgEjQ8xG6S6aDLGGWXzMQn2PMChX3035hdB2H9NmpbCfiTzGEBx4Xg4P7Y4dtetv6Uw==}
 
-  '@sap-ai-sdk/tabpfn@2.18.1-20261204121849.0':
-    resolution: {integrity: sha512-EB3gL+E56ZHNZiyXadelTz/zC14Vv6DAyZjjHDksMv9tlv3P1ISVbNP8BgtVBsans5LmZiYlnslj2iW8OAkK6w==}
+  '@sap-ai-sdk/tabpfn@2.18.1-20261207011147.0':
+    resolution: {integrity: sha512-oj4WYziskUkDl3eX9gHARUM1akQmI0tDuglkqeiv/Oi5+ZOqi1MDR+9HulkxtGbATWbL2DyuvzY/8C6nTk23WQ==}
 
   '@sap-ai-sdk/tabular-orchestration@2.19.1':
     resolution: {integrity: sha512-SSVCKwu3cZ5ufS6wzpQJ+vbKsZWG0nmj0XYQnkJgR/iROvY19cUIuDRLIRCoem1HDrv5ODIVJAdgzS8EOIBzRQ==}
@@ -5054,8 +5054,8 @@ packages:
     resolution: {integrity: sha512-7x81NCL719oNbsq/3mh+hVrAWmFuEYUqrq/Iw3kUzH8ReypT9QQ0BLoJS7/G9k6N81XjW4qHWtjWwe/9eLy1EQ==}
     engines: {node: '>=12'}
 
-  openai@7.68.0:
-    resolution: {integrity: sha512-39mz1phfi3O0VplxCnHXHnW7BE+yhcveF7RsLEn9s5zEXdhoknrxd56xErTNVj7NbBsuzPIM1YYCUY6zj+a8OQ==}
+  openai@7.69.0:
+    resolution: {integrity: sha512-zFuA6A69+xt/V+y2GKjDjT8hIX4Rtlem+uWvVoQQnbaUwOpWqh8dVwzF+P15ca4uG7mo73jCiSMkWEx1c2lYsg==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@aws-sdk/credential-provider-node': '>=3.972.0 <4'
@@ -9222,12 +9222,12 @@ snapshots:
       '@jsonjoy.com/codegen': 17.67.0(tslib@2.9.1)
       tslib: 2.9.1
 
-  '@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)':
+  '@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)':
     dependencies:
       '@cfworker/json-schema': 4.1.7
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.14.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      langsmith: 0.14.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       mustache: 4.2.0
       p-queue: 6.6.2
       zod: 4.6.7
@@ -9238,13 +9238,13 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))':
+  '@langchain/langgraph-checkpoint@1.2.3(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))':
     dependencies:
-      '@langchain/core': 1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      '@langchain/core': 1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
 
-  '@langchain/langgraph-sdk@1.17.0(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@langchain/langgraph-sdk@1.17.0(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@langchain/core': 1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      '@langchain/core': 1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       '@langchain/protocol': 0.0.21
       '@types/json-schema': 7.0.15
       p-queue: 9.3.5
@@ -9253,11 +9253,11 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@langchain/langgraph@1.7.6(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
+  '@langchain/langgraph@1.7.6(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)':
     dependencies:
-      '@langchain/core': 1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))
-      '@langchain/langgraph-sdk': 1.17.0(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@langchain/core': 1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))
+      '@langchain/langgraph-sdk': 1.17.0(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@langchain/protocol': 0.0.21
       '@standard-schema/spec': 1.1.0
       zod: 4.6.7
@@ -9488,15 +9488,6 @@ snapshots:
 
   '@polka/url@1.0.0-next.29': {}
 
-  '@sap-ai-sdk/ai-api@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
-    dependencies:
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-    transitivePeerDependencies:
-      - debug
-      - supports-color
-
   '@sap-ai-sdk/ai-api@2.19.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
       '@sap-ai-sdk/core': 2.19.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -9506,19 +9497,18 @@ snapshots:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/context-registry@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/ai-api@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/core@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/context-registry@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-cloud-sdk/http-client': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-cloud-sdk/openapi': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     transitivePeerDependencies:
       - debug
       - supports-color
@@ -9533,17 +9523,27 @@ snapshots:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/document-grounding@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/core@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-cloud-sdk/http-client': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-cloud-sdk/openapi': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/foundation-models@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/document-grounding@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-ai-sdk/ai-api': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+    transitivePeerDependencies:
+      - debug
+      - supports-color
+
+  '@sap-ai-sdk/foundation-models@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+    dependencies:
+      '@sap-ai-sdk/ai-api': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/http-client': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -9551,64 +9551,64 @@ snapshots:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/langchain@2.18.1-20261204121849.0(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(debug@4.4.3(supports-color@8.1.1))(langchain@1.6.9(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/langchain@2.19.2-20261207011147.0(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(debug@4.4.3(supports-color@8.1.1))(langchain@1.6.9(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1))(supports-color@8.1.1)':
     dependencies:
-      '@langchain/core': 1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
-      '@sap-ai-sdk/ai-api': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/foundation-models': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/orchestration': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@langchain/core': 1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      '@sap-ai-sdk/ai-api': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/foundation-models': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/orchestration': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     optionalDependencies:
-      langchain: 1.6.9(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1)
+      langchain: 1.6.9(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/llm-batch@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/llm-batch@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/openai@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(supports-color@8.1.1)(ws@8.23.1)':
+  '@sap-ai-sdk/openai@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(supports-color@8.1.1)(ws@8.23.1)':
     dependencies:
-      '@sap-ai-sdk/ai-api': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/ai-api': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      openai: 7.68.0(ws@8.23.1)(zod@4.6.7)
+      openai: 7.69.0(ws@8.23.1)(zod@4.6.7)
     optionalDependencies:
       ws: 8.23.1
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/orchestration@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/orchestration@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-ai-sdk/ai-api': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/prompt-registry': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/ai-api': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/prompt-registry': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       yaml: 2.9.1
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/prompt-registry@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/prompt-registry@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       zod: 4.6.7
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/rpt@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/rpt@2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-ai-sdk/ai-api': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/ai-api': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/http-client': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/util': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -9616,10 +9616,10 @@ snapshots:
       - debug
       - supports-color
 
-  '@sap-ai-sdk/tabpfn@2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
+  '@sap-ai-sdk/tabpfn@2.18.1-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)':
     dependencies:
-      '@sap-ai-sdk/ai-api': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
-      '@sap-ai-sdk/core': 2.18.1-20261204121849.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/ai-api': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
+      '@sap-ai-sdk/core': 2.19.2-20261207011147.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/connectivity': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       '@sap-cloud-sdk/http-client': 4.10.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
     transitivePeerDependencies:
@@ -12395,12 +12395,12 @@ snapshots:
 
   kuler@2.0.0: {}
 
-  langchain@1.6.9(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1):
+  langchain@1.6.9(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(ws@8.23.1):
     dependencies:
-      '@langchain/core': 1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
-      '@langchain/langgraph': 1.7.6(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
-      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))
-      langsmith: 0.14.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      '@langchain/core': 1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
+      '@langchain/langgraph': 1.7.6(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(zod@4.6.7)
+      '@langchain/langgraph-checkpoint': 1.2.3(@langchain/core@1.5.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1))
+      langsmith: 0.14.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@opentelemetry/api'
@@ -12411,11 +12411,11 @@ snapshots:
       - react-dom
       - ws
 
-  langsmith@0.14.1(openai@7.68.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1):
+  langsmith@0.14.1(openai@7.69.0(ws@8.23.1)(zod@4.6.7))(ws@8.23.1):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
-      openai: 7.68.0(ws@8.23.1)(zod@4.6.7)
+      openai: 7.69.0(ws@8.23.1)(zod@4.6.7)
       ws: 8.23.1
 
   latest-version@7.0.0:
@@ -13226,7 +13226,7 @@ snapshots:
       is-docker: 2.2.1
       is-wsl: 2.2.0
 
-  openai@7.68.0(ws@8.23.1)(zod@4.6.7):
+  openai@7.69.0(ws@8.23.1)(zod@4.6.7):
     optionalDependencies:
       ws: 8.23.1
       zod: 4.6.7
